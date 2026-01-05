@@ -1,0 +1,7 @@
+{
+  "name": "Caça Vazamentos Jundiaí",
+  "description": "Site profissional de caça vazamentos focado na região de Jundiaí, com design moderno, ilustrações 2D e alto índice de conversão.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
